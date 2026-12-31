@@ -4,6 +4,9 @@
 
 Harici `.css`, `.stil.css` veya `.js` dosyası içermez; tüm SVG verileri, çeviriler, stiller ve JavaScript kodları `index.html` içine gömülüdür.
 
+# Önizleme
+<img src="https://raw.githubusercontent.com/umitsolmz/cc0-ikonlar/refs/heads/main/assets/demo.gif" alt="img" class="responsive">
+
 ## Özellikler
 
 - **Tek Dosya & Çevrimdışı Çalışma:** `index.html` dosyasını herhangi bir tarayıcıda açarak internet bağlantısı olmadan kullanabilirsiniz.
